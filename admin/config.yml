@@ -1,0 +1,92 @@
+backend:
+  name: turbo-github
+  # Replace this with the Site ID shown in your Decap Turbo site dashboard.
+  turbo_site_id: REPLACE_WITH_DECAP_TURBO_SITE_ID
+  branch: main
+
+site_url: https://sultanphotovideoarts.co.ke
+logo_url: /media/sultan-emblem.png
+media_folder: media
+public_folder: /media
+
+publish_mode: simple
+locale: en
+
+collections:
+  - name: website
+    label: Website content
+    files:
+      - name: settings
+        label: Brand, hero & socials
+        file: content/site.json
+        format: json
+        fields:
+          - label: Brand & contact
+            name: brand
+            widget: object
+            fields:
+              - { label: Business name, name: name, widget: string }
+              - { label: Tagline, name: tagline, widget: string, required: false }
+              - { label: Public phone number, name: phoneDisplay, widget: string }
+              - { label: WhatsApp number (country code, no + or leading 0), name: phoneInternational, widget: string, hint: 'Kenya example: 254702874196' }
+              - { label: Default WhatsApp message, name: whatsappMessage, widget: text }
+          - label: Hero section
+            name: hero
+            widget: object
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Main headline, name: title, widget: string }
+              - { label: Intro text, name: intro, widget: text }
+              - { label: Hero background image URL, name: backgroundImage, widget: image, required: false, hint: 'Paste a public image URL. For best results use a wide image.' }
+          - label: About section
+            name: about
+            widget: object
+            fields:
+              - { label: About text, name: description, widget: text }
+          - label: Social media links
+            name: socials
+            widget: list
+            summary: '{{fields.name}} — {{fields.handle}}'
+            fields:
+              - { label: Platform name, name: name, widget: string }
+              - { label: Profile URL, name: url, widget: string }
+              - { label: Username / handle, name: handle, widget: string, required: false }
+              - { label: Show on website, name: enabled, widget: boolean, default: true }
+
+      - name: portfolio
+        label: Portfolio gallery
+        file: content/portfolio.json
+        format: json
+        fields:
+          - label: Projects
+            name: items
+            widget: list
+            summary: '{{fields.title}} — {{fields.category}}'
+            add_to_top: true
+            fields:
+              - { label: Project title, name: title, widget: string }
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - Weddings
+                  - Funerals & memorials
+                  - Birthdays & celebrations
+                  - Video shoots
+                  - Live streaming
+                  - Conferences & corporate
+                  - Documentaries
+                  - Event photography
+              - { label: Short description, name: description, widget: text, required: false }
+              - { label: Cover image, name: cover, widget: image, hint: 'This image appears on the public portfolio card.' }
+              - { label: Image alt text, name: alt, widget: string, required: false }
+              - label: Media type
+                name: mediaType
+                widget: select
+                options:
+                  - { label: Image / photo, value: image }
+                  - { label: Video, value: video }
+                default: image
+              - { label: Upload video file (optional), name: videoFile, widget: file, required: false, hint: 'Use a short, compressed MP4. For long films, use the video URL field instead.' }
+              - { label: YouTube / Vimeo video URL (optional), name: videoUrl, widget: string, required: false }
+              - { label: Year, name: year, widget: string, required: false }

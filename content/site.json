@@ -1,0 +1,25 @@
+{
+  "brand": {
+    "name": "Sultan Photo Video Arts",
+    "tagline": "Your moments. Our craft. A legacy in every frame.",
+    "phoneDisplay": "+254 702 874 196",
+    "phoneInternational": "254702874196",
+    "whatsappMessage": "Hello Sultan Photo Video Arts, I would like to make an enquiry."
+  },
+  "hero": {
+    "eyebrow": "THE ART OF PRESERVING WHAT MATTERS",
+    "title": "Every moment has a story.",
+    "intro": "We turn fleeting moments into photographs and films you will return to for a lifetime.",
+    "backgroundImage": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88"
+  },
+  "about": {
+    "description": "We believe the best visual work does more than document what happened. It brings you back to how it felt. Our approach combines attentive storytelling, considered composition and professional production from the first conversation to the final edit."
+  },
+  "socials": [
+    { "name": "Instagram", "url": "https://www.instagram.com/sultanphotovideoarts/", "handle": "@sultanphotovideoarts", "enabled": true },
+    { "name": "Facebook", "url": "https://www.facebook.com/sultanphotovideoarts/", "handle": "@sultanphotovideoarts", "enabled": true },
+    { "name": "TikTok", "url": "https://www.tiktok.com/@sultanphotovideoarts", "handle": "@sultanphotovideoarts", "enabled": true },
+    { "name": "YouTube", "url": "https://www.youtube.com/@sultanphotovideoarts", "handle": "@sultanphotovideoarts", "enabled": true },
+    { "name": "X", "url": "https://x.com/sultanphotovideoarts", "handle": "@sultanphotovideoarts", "enabled": false }
+  ]
+}
